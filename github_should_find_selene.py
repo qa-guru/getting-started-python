@@ -1,4 +1,4 @@
-from selene import browser, be, have
+from selene import browser, have
 
 
 browser.open('https://github.com/search')
